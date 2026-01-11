@@ -1,0 +1,8 @@
+
+{
+  "name": "Fiber Script Pro - Sistema de Baixa",
+  "description": "Uma evolução web moderna do seu script de baixa de fibra óptica, com temas dinâmicos, salvamento local, validação e interface responsiva.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
